@@ -74,6 +74,7 @@ For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message m
 - [How to Scrape Glassdoor: Step-By-Step Guide 2026](https://brightdata.com/blog/web-data/how-to-scrape-glassdoor)
 
 ## Apify
+- [Connect ChatGPT to real-time web data in 5 minutes (MCP)](https://blog.apify.com/chatgpt-mcp/)
 - [How to build an MCP server (and when you don't need to)](https://blog.apify.com/build-mcp-server/)
 - [AI agents hallucinate prices: LLM grounding with live data](https://blog.apify.com/llm-grounding-with-live-data/)
 - [Best AI tools for small business: 8 affordable picks by job](https://blog.apify.com/best-ai-tools-for-small-business/)
