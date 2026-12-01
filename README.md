@@ -143,6 +143,9 @@ For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message m
 - [Playwright Automation Tool in the Cloud: Setup & Benchmarks](https://gologin.com/blog/playwright-automation-tool-in-the-cloud/)
 
 ## Evomi
+- [Anonymous Proxies and Proxy Anonymity Levels: What a Server Actually Sees](https://evomi.com/blog/proxy-anonymity-levels)
+- [Proxy vs VPN (and Residential VPNs): What Each One Actually Does](https://evomi.com/blog/residential-proxy-vs-vpn-benefits)
+- [HTTP Error 429 Too Many Requests: What It Means and How to Handle It](https://evomi.com/blog/429-too-many-requests)
 - [HTTP 499 Client Closed Request: What It Means and How to Fix It](https://evomi.com/blog/http-499-status-code)
 - [Error 407 Proxy Authentication Required: Causes and Fixes](https://evomi.com/blog/407-proxy-authentication-required)
 - [Benchmarking Datacenter Proxies Under Concurrency](https://evomi.com/blog/benchmark-datacenter-proxies-concurrency)
