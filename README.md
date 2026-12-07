@@ -7,6 +7,7 @@ Developer content for companies that build web data and AI infrastructure. All a
 For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message me on [LinkedIn](https://www.linkedin.com/in/triposat/).
 
 ## Bright Data
+- [Bright Data Claude Plugin: Live Pages, SEO Tags, and Prices](https://brightdata.com/blog/ai/claude-plugin-with-bright-data)
 - [DigitalOcean MCP: Use Bright Data in Claude Code](https://brightdata.com/blog/ai/digitalocean-mcp-with-bright-data)
 - [The 6 Best Codex Skills in 2026: Tested & Ranked](https://brightdata.com/blog/ai/best-codex-skills)
 - [DigitalOcean Managed Agents: Live web data with Bright Data](https://brightdata.com/blog/ai/digitalocean-managed-agents-with-bright-data)
