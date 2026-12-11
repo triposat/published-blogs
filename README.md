@@ -112,6 +112,7 @@ For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message m
 - [How to use Python to connect and interact with APIs](https://blog.apify.com/python-and-apis/)
 
 ## ScrapingBee
+- [ScrapingBee vs Firecrawl (2026): Features Compared](https://www.scrapingbee.com/blog/scrapingbee-vs-firecrawl/)
 - [How to Build an LLM Visibility Tracker With Python](https://www.scrapingbee.com/blog/how-to-build-an-llm-visibility-tracker-with-python/)
 - [Auto-Repairing Web Scraping: Self-Healing Selenium Workflows](https://www.scrapingbee.com/blog/auto-repairing-web-scraping-selenium-autoqallms/)
 - [Playwright & Puppeteer on AWS Lambda: Serverless Scraping Guide](https://www.scrapingbee.com/blog/playwright-puppeteer-aws-lambda-web-scraping/)
