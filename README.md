@@ -2,9 +2,9 @@
 
 # Published articles
 
-Technical articles I wrote for web data and AI infrastructure companies, under my name. They cover web scraping, proxies, browser automation, AI agents and RAG.
+Technical guides, comparisons and research for web data and AI infrastructure companies, published under my name. Topics include web scraping, proxies, browser automation, AI agents and RAG.
 
-Ghostwritten work is not listed here. It is available on request.
+This page lists bylined work only. I also ghostwrite for other companies, and details are available on request.
 
 For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message me on [LinkedIn](https://www.linkedin.com/in/triposat/).
 
