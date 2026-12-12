@@ -2,7 +2,9 @@
 
 These are technical guides, comparisons and research for web data and AI infrastructure companies, published under my name. I also ghostwrite for other companies. Ask me for details.
 
-[hello@doccraft.dev](mailto:hello@doccraft.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/triposat/)
+**Companies** &nbsp;[Bright Data](#bright-data) &nbsp;·&nbsp; [Apify](#apify) &nbsp;·&nbsp; [ScrapingBee](#scrapingbee) &nbsp;·&nbsp; [Gologin](#gologin) &nbsp;·&nbsp; [Evomi](#evomi) &nbsp;·&nbsp; [ScrapingAnt](#scrapingant) &nbsp;·&nbsp; [Scrape.do](#scrapedo) &nbsp;·&nbsp; [Earlier writing](#earlier-writing)
+
+**Contact** &nbsp;[hello@doccraft.dev](mailto:hello@doccraft.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/triposat/)
 
 ## Bright Data
 - [Bright Data Claude Plugin: Live Pages, SEO Tags, and Prices](https://brightdata.com/blog/ai/claude-plugin-with-bright-data)
@@ -135,7 +137,7 @@ These are technical guides, comparisons and research for web data and AI infrast
 - [Scrapy Playwright Tutorial: How to Scrape Dynamic Websites](https://www.scrapingbee.com/blog/scrapy-playwright-tutorial/)
 - [Puppeteer Stealth Tutorial; How to Set Up & Use (+ Working Alternatives)](https://www.scrapingbee.com/blog/puppeteer-stealth-tutorial-with-examples/)
 
-## GoLogin
+## Gologin
 - [BrowserAct Review 2026: Speed, Concurrency and Real Pricing](https://gologin.com/blog/browseract-review/)
 - [Notte.cc Review 2026: Speed, Concurrency and Real Pricing](https://gologin.com/blog/notte-review/)
 - [Obscura Headless Browser Review: Speed, Concurrency, & Total Cost](https://gologin.com/blog/obscura-review/)
