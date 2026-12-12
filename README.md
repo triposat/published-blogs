@@ -1,6 +1,6 @@
 # Published articles
 
-These are technical guides, comparisons and research for web data and AI infrastructure companies, published under my name. I also ghostwrite for other companies. Ask me for details.
+Technical guides, comparisons and original research for web data and AI infrastructure companies, published under my name. I also ghostwrite for companies in this industry, and details are available on request.
 
 For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message me on [LinkedIn](https://www.linkedin.com/in/triposat/).
 
@@ -181,7 +181,7 @@ For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message m
 - [Web Scraping in Rust](https://scrape.do/blog/web-scraping-in-rust/)
 - [Web Scraping in Perl](https://scrape.do/blog/web-scraping-in-perl/)
 
-## Earlier writing
+## Earlier work
 
 ### Apify
 - [Go vs. Python: pros and cons](https://blog.apify.com/go-vs-python/)
