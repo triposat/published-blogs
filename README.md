@@ -1,6 +1,6 @@
 # Published articles
 
-Technical guides, comparisons and research for web data and AI infrastructure companies, published under my name. I also ghostwrite, with details on request.
+These are technical guides, comparisons and research for web data and AI infrastructure companies, published under my name. I also ghostwrite for other companies. Ask me for details.
 
 [hello@doccraft.dev](mailto:hello@doccraft.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/triposat/)
 
