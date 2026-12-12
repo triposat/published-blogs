@@ -2,9 +2,7 @@
 
 These are technical guides, comparisons and research for web data and AI infrastructure companies, published under my name. I also ghostwrite for other companies. Ask me for details.
 
-**Companies** &nbsp;[Bright Data](#bright-data) &nbsp;·&nbsp; [Apify](#apify) &nbsp;·&nbsp; [ScrapingBee](#scrapingbee) &nbsp;·&nbsp; [Gologin](#gologin) &nbsp;·&nbsp; [Evomi](#evomi) &nbsp;·&nbsp; [ScrapingAnt](#scrapingant) &nbsp;·&nbsp; [Scrape.do](#scrapedo) &nbsp;·&nbsp; [Earlier writing](#earlier-writing)
-
-**Contact** &nbsp;[hello@doccraft.dev](mailto:hello@doccraft.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/triposat/)
+For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message me on [LinkedIn](https://www.linkedin.com/in/triposat/).
 
 ## Bright Data
 - [Bright Data Claude Plugin: Live Pages, SEO Tags, and Prices](https://brightdata.com/blog/ai/claude-plugin-with-bright-data)
