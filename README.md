@@ -2,11 +2,9 @@
 
 # Published articles
 
-Technical guides, comparisons and research for web data and AI infrastructure companies, published under my name. Topics include web scraping, proxies, browser automation, AI agents and RAG.
+Technical guides, comparisons and research for web data and AI infrastructure companies, published under my name. I also ghostwrite, with details on request.
 
-This page lists bylined work only. I also ghostwrite for other companies, and details are available on request.
-
-For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message me on [LinkedIn](https://www.linkedin.com/in/triposat/).
+[hello@doccraft.dev](mailto:hello@doccraft.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/triposat/)
 
 ## Bright Data
 - [Bright Data Claude Plugin: Live Pages, SEO Tags, and Prices](https://brightdata.com/blog/ai/claude-plugin-with-bright-data)
