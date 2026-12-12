@@ -1,5 +1,3 @@
-<img src="assets/banner.png" alt="" width="100%">
-
 # Published articles
 
 Technical guides, comparisons and research for web data and AI infrastructure companies, published under my name. I also ghostwrite, with details on request.
