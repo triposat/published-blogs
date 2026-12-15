@@ -151,6 +151,7 @@ For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message m
 - [Playwright Automation Tool in the Cloud: Setup & Benchmarks](https://gologin.com/blog/playwright-automation-tool-in-the-cloud/)
 
 ## Evomi
+- [What Is a Proxy Server, and How Does It Work?](https://evomi.com/blog/proxy-servers-explained)
 - [Anonymous Proxies and Proxy Anonymity Levels: What a Server Actually Sees](https://evomi.com/blog/proxy-anonymity-levels)
 - [Proxy vs VPN (and Residential VPNs): What Each One Actually Does](https://evomi.com/blog/residential-proxy-vs-vpn-benefits)
 - [HTTP Error 429 Too Many Requests: What It Means and How to Handle It](https://evomi.com/blog/429-too-many-requests)
