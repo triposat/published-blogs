@@ -165,6 +165,9 @@ For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message m
 - [Scraper API vs. Scraping Browser: When to Use Each One](https://evomi.com/blog/scraper-api-vs-scraping-browser)
 - [Monitor website changes in Python without false alerts](https://evomi.com/blog/monitor-website-changes-python)
 
+## Proxyon
+- [Byteful vs. Proxyon: Residential Proxy Pricing, KYC, and Setup Compared](https://proxyon.io/blog/byteful-vs-proxyon)
+
 ## ScrapingAnt
 - [How to Scrape Google Images](https://scrapingant.com/blog/how-to-scrape-google-images)
 - [How to Scrape Google Trends](https://scrapingant.com/blog/scrape-google-trends)
