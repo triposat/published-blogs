@@ -168,6 +168,7 @@ For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message m
 
 ## Proxyon
 - [Byteful vs. Proxyon: Residential Proxy Pricing, KYC, and Setup Compared](https://proxyon.io/blog/byteful-vs-proxyon)
+- [Rotating Residential Proxies Explained: How They Work and When to Use Them](https://proxyon.io/blog/rotating-residential-proxies-explained)
 
 ## ScrapingAnt
 - [How to Scrape Google Images](https://scrapingant.com/blog/how-to-scrape-google-images)
