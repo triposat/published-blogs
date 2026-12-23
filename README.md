@@ -139,6 +139,7 @@ For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message m
 - [Puppeteer Stealth Tutorial; How to Set Up & Use (+ Working Alternatives)](https://www.scrapingbee.com/blog/puppeteer-stealth-tutorial-with-examples/)
 
 ## Gologin
+- [How to Use a Scraper API: A Step-by-Step Guide With Amazon, Zillow, and Walmart](https://gologin.com/blog/how-to-use-a-scraper-api/)
 - [Axiom.ai Review 2026: Speed, Concurrency and Real Pricing](https://gologin.com/blog/axiom-ai-review/)
 - [BrowserAct Review 2026: Speed, Concurrency and Real Pricing](https://gologin.com/blog/browseract-review/)
 - [Notte.cc Review 2026: Speed, Concurrency and Real Pricing](https://gologin.com/blog/notte-review/)
