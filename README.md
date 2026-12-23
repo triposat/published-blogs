@@ -5,6 +5,7 @@ Technical guides, comparisons and original research for web data and AI infrastr
 For projects, email [hello@doccraft.dev](mailto:hello@doccraft.dev) or message me on [LinkedIn](https://www.linkedin.com/in/triposat/).
 
 ## Bright Data
+- [The 3 Best Codex Plugins in 2026: Tested & Ranked](https://brightdata.com/blog/ai/best-codex-plugins)
 - [The 6 Best Claude Code Plugins in 2026](https://brightdata.com/blog/ai/best-claude-code-plugins)
 - [Bright Data Claude Plugin: Live Pages, SEO Tags, and Prices](https://brightdata.com/blog/ai/claude-plugin-with-bright-data)
 - [DigitalOcean MCP: Use Bright Data in Claude Code](https://brightdata.com/blog/ai/digitalocean-mcp-with-bright-data)
